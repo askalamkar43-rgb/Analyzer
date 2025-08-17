@@ -1,5 +1,5 @@
 'use client';
-
+import React from 'react';
 import { AreaChart, Area, LineChart, Line, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, ComposedChart } from 'recharts';
 import type { CandlestickData } from '@/lib/upstox';
 
